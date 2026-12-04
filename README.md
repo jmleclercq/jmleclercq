@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm jmleclercq 👋</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTB-Master-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" />
+  <img src="https://img.shields.io/badge/Hack%20The%20Box-PRODIGY-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
   <img src="https://img.shields.io/badge/ESPHome-Builder-000000?style=for-the-badge&logo=esphome" />
   <img src="https://img.shields.io/badge/Home%20Assistant-Enthusiast-41BDF5?style=for-the-badge&logo=homeassistant&logoColor=white" />
   <img src="https://img.shields.io/badge/Based%20in-France-002395?style=for-the-badge&logo=googlemaps&logoColor=white" />
