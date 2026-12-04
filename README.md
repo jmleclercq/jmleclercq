@@ -5,6 +5,8 @@
   <img src="https://img.shields.io/badge/ESPHome-Builder-000000?style=for-the-badge&logo=esphome" />
   <img src="https://img.shields.io/badge/Home%20Assistant-Enthusiast-41BDF5?style=for-the-badge&logo=homeassistant&logoColor=white" />
   <img src="https://img.shields.io/badge/Based%20in-France-002395?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%201%25%20Worldwide-88b500?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Armagu3don)
+
 </p>
 
 <p align="center">
