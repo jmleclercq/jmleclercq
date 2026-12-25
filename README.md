@@ -16,6 +16,22 @@
 
 ---
 
+## 🗺️ GeneoAtlas
+
+<p align="left">
+  <a href="https://jmleclercq.github.io/geneoatlas/?demo"><img src="https://img.shields.io/badge/%E2%96%B6-Live%20demo-4338ca?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://github.com/jmleclercq/geneoatlas"><img src="https://img.shields.io/github/stars/jmleclercq/geneoatlas?style=for-the-badge&color=4338ca&label=stars" alt="Stars" /></a>
+  <a href="https://github.com/jmleclercq/geneoatlas/releases/latest"><img src="https://img.shields.io/github/v/release/jmleclercq/geneoatlas?style=for-the-badge&color=4338ca" alt="Latest release" /></a>
+</p>
+
+Follow your ancestors' lives on a map, from a GEDCOM genealogy file: animated life journeys, lineages, family towns, and the houses and shops where they lived. No account, your data stays on your device.
+
+<a href="https://github.com/jmleclercq/geneoatlas"><img src="https://raw.githubusercontent.com/jmleclercq/geneoatlas/main/docs/images/banner.svg" alt="GeneoAtlas" width="100%" /></a>
+
+**[github.com/jmleclercq/geneoatlas](https://github.com/jmleclercq/geneoatlas)**
+
+---
+
 ## ⌨️ hastty
 
 <p align="left">
